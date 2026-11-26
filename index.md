@@ -22,4 +22,4 @@ hello,sweetie!
 
 板绘的一次小尝试，看来磕磕绊绊，并不熟悉
 
-<img scr="images/a try.png" alt="图片" width="400">
+<img src="images/a_try.png" alt="图片" width="400">
